@@ -2,6 +2,7 @@ import React from 'react';
 import './styles/global.css';
 
 // Components
+import AnimatedBackground from './components/AnimatedBackground';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
@@ -14,6 +15,7 @@ import Footer from './components/Footer';
 function App() {
     return (
         <div className="app-container">
+            <AnimatedBackground />
             <Navbar />
             <main>
                 <Hero />

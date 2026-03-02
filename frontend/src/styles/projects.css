@@ -1,11 +1,27 @@
 .projects-section {
-    background-color: var(--bg-color);
+    background-color: rgba(var(--bg-color-rgb), 0.8);
+    position: relative;
+}
+
+.projects-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at 20% 50%, rgba(var(--primary-rgb), 0.05), transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(var(--primary-rgb), 0.03), transparent 50%);
+    pointer-events: none;
+    z-index: 0;
 }
 
 .projects-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
     gap: 2rem;
+    position: relative;
+    z-index: 1;
 }
 
 .project-card {
@@ -18,6 +34,24 @@
     display: flex;
     flex-direction: column;
     height: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.project-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--primary-color), transparent);
+    opacity: 0;
+    transition: opacity var(--transition-normal);
+}
+
+.project-card:hover::before {
+    opacity: 1;
 }
 
 .project-card:hover {
@@ -26,30 +60,55 @@
     border-color: var(--primary-color);
 }
 
-.project-header {
+.project-icon-wrapper {
+    width: 64px;
+    height: 64px;
+    background: linear-gradient(135deg, var(--secondary-color), rgba(var(--primary-rgb), 0.1));
+    border-radius: 0.75rem;
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    justify-content: center;
+    color: var(--primary-color);
     margin-bottom: 1.5rem;
+    transition: all var(--transition-normal);
+    border: 1px solid rgba(var(--primary-rgb), 0.2);
+}
+
+.project-card:hover .project-icon-wrapper {
+    transform: scale(1.1) rotate(5deg);
+    background: linear-gradient(135deg, var(--primary-color), rgba(var(--primary-rgb), 0.3));
+    border-color: var(--primary-color);
 }
 
 .project-links {
     display: flex;
     gap: 1rem;
+    margin-top: auto;
 }
 
 .project-links a {
     color: var(--text-muted);
-    transition: color var(--transition-fast);
+    transition: all var(--transition-fast);
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.5rem;
+    background-color: var(--secondary-color);
 }
 
 .project-links a:hover {
-    color: var(--primary-color);
+    color: white;
+    background-color: var(--primary-color);
+    transform: translateY(-3px);
 }
 
 .project-title {
     font-size: 1.25rem;
     margin-bottom: 1rem;
+    color: var(--text-main);
+    transition: color var(--transition-fast);
 }
 
 .project-card:hover .project-title {

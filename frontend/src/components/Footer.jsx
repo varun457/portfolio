@@ -10,20 +10,20 @@ const Footer = () => {
             <div className="container footer-container">
                 <div className="footer-content">
                     <div className="footer-brand">
-                        <h3>Varun Kumar.</h3>
+                        <h3>Varun Kumar S.</h3>
                         <p className="text-muted">
-                            Computer Science Engineer building digital experiences with passion and precision.
+                            Computer Science student building practical and impactful software solutions with passion for AI and problem-solving.
                         </p>
                     </div>
 
                     <div className="footer-social">
-                        <a href="https://github.com/varun" target="_blank" rel="noreferrer" aria-label="GitHub">
+                        <a href="https://github.com/varun457" target="_blank" rel="noreferrer" aria-label="GitHub">
                             <Github size={20} />
                         </a>
-                        <a href="https://linkedin.com/in/varun" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+                        <a href="https://www.linkedin.com/in/varun-kumar-s-604172330/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
                             <Linkedin size={20} />
                         </a>
-                        <a href="mailto:varun@example.com" aria-label="Email">
+                        <a href="mailto:varunatsvce@gmail.com" aria-label="Email">
                             <Mail size={20} />
                         </a>
                     </div>

@@ -19,9 +19,11 @@ body {
     transition: background-color var(--transition-normal), color var(--transition-normal);
     line-height: 1.6;
     overflow-x: hidden;
+    position: relative;
 }
 
 h1,
+
 h2,
 h3,
 h4,

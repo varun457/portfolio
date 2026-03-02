@@ -1,5 +1,30 @@
 .skills-section {
-    background-color: var(--secondary-color);
+    background-color: rgba(var(--bg-color-rgb), 0.8);
+    position: relative;
+}
+
+.skills-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(var(--primary-rgb), 0.06), transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.skills-section::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: -200px;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(var(--primary-rgb), 0.04), transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
 }
 
 .skills-grid {

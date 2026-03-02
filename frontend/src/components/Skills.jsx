@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
+import Reveal from './Reveal';
 import '../styles/skills.css';
 
 const SkillBar = ({ name, level, index }) => {
@@ -70,34 +71,41 @@ const Skills = () => {
     return (
         <section id="skills" className="skills-section">
             <div className="container">
-                <div className="section-header text-center animate-slide-up">
-                    <h2>Technical Skills</h2>
-                    <div className="header-line"></div>
-                </div>
+                <Reveal animation="animate-slide-up">
+                    <div className="section-header text-center">
+                        <h2>Technical Skills</h2>
+                        <div className="header-line"></div>
+                    </div>
+                </Reveal>
 
                 <div className="skills-grid">
                     {skillCategories.map((category, catIdx) => (
-                        <div
+                        <Reveal
                             key={category.title}
-                            className={`skill-card animate-slide-up delay-${(catIdx + 1) * 100}`}
+                            animation="animate-slide-up"
+                            delay={`delay-${(catIdx + 1) * 100}`}
+                            className="skill-card-reveal"
                         >
-                            <h3 className="skill-card-title">{category.title}</h3>
-                            <div className="skill-list">
-                                {category.skills.map((skill, idx) => (
-                                    <SkillBar
-                                        key={skill.name}
-                                        name={skill.name}
-                                        level={skill.level}
-                                        index={idx}
-                                    />
-                                ))}
+                            <div className="skill-card">
+                                <h3 className="skill-card-title">{category.title}</h3>
+                                <div className="skill-list">
+                                    {category.skills.map((skill, idx) => (
+                                        <SkillBar
+                                            key={skill.name}
+                                            name={skill.name}
+                                            level={skill.level}
+                                            index={idx}
+                                        />
+                                    ))}
+                                </div>
                             </div>
-                        </div>
+                        </Reveal>
                     ))}
                 </div>
             </div>
         </section>
     );
 };
+
 
 export default Skills;

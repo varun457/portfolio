@@ -16,33 +16,33 @@ export const getProjects = async () => {
         return [
             {
                 id: 1,
-                title: "AI Image Generator",
-                description: "A full-stack application using Stable Diffusion to generate high-quality images from text descriptions. Features user authentication and a gallery of generations.",
-                tech_stack: ["React", "FastAPI", "Python", "Supabase"],
-                github_link: "https://github.com/varun/ai-image-gen",
-                live_link: "https://ai-image-gen.demo.com",
+                title: "FINTRIX",
+                description: "An AI-powered financial management assistant designed to help users track transactions, analyze spending patterns, and receive intelligent financial insights. Features machine learning-based anomaly detection and personalized spending alerts.",
+                tech_stack: ["React", "Python", "Machine Learning", "TensorFlow"],
+                github_link: "https://github.com/varun/fintrix",
+                live_link: null,
                 image_url: null,
-                tags: ["AI/ML", "Full Stack"]
+                tags: ["AI/ML", "Finance"]
             },
             {
                 id: 2,
-                title: "E-Commerce Analytics Dashboard",
-                description: "A comprehensive dashboard for e-commerce store owners to track sales, manage inventory, and view customer demographics using interactive charts.",
-                tech_stack: ["React", "Chart.js", "Node.js", "PostgreSQL"],
-                github_link: "https://github.com/varun/ecommerce-dashboard",
+                title: "Civic Issue Reporting System",
+                description: "A web-based platform enabling citizens to report local infrastructure and civic issues with real-time tracking of resolution status. Implements location-based categorization, automated status updates, and transparency mechanisms to improve government response efficiency.",
+                tech_stack: ["React", "Node.js", "MongoDB", "Google Maps API"],
+                github_link: "https://github.com/varun/civic-issues",
                 live_link: null,
                 image_url: null,
-                tags: ["Data Viz", "Frontend"]
+                tags: ["Civic Tech", "Full Stack"]
             },
             {
                 id: 3,
-                title: "Secure Chat Application",
-                description: "End-to-end encrypted real-time chat application featuring group chats, file sharing, and message persistence.",
-                tech_stack: ["Next.js", "Socket.io", "MongoDB", "WebRTC"],
-                github_link: "https://github.com/varun/secure-chat",
-                live_link: "https://secure-chat.demo.com",
+                title: "MIRAGE",
+                description: "A custom-built conversational AI chatbot designed for intelligent dialogue and problem-solving. Features natural language processing capabilities, context awareness, and seamless integration with web applications for enhanced user support.",
+                tech_stack: ["React", "Python", "NLP", "WebSocket"],
+                github_link: "https://github.com/varun/mirage-chatbot",
+                live_link: null,
                 image_url: null,
-                tags: ["Real-time", "Security"]
+                tags: ["AI/NLP", "Chatbot"]
             }
         ];
     }
